@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101114" />
+    <title>Tenfold · 5v5 Matchmaking</title>
+    <link rel="icon" href="/static/mark.svg" />
+    <link
+      rel="preload"
+      href="/static/fonts/display.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="preload" href="/static/fonts/body.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/static/style.css" />
+    <script type="module" src="/static/app.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap top">
+        <a class="brand" href="#play"><img alt="" src="/static/mark.svg" />TENFOLD</a>
+        <nav aria-label="Main"></nav>
+        <div class="account">
+          <span id="connection" role="status">Connecting</span>
+          <button id="user" data-action="edit" aria-label="Edit profile"></button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap" id="page">
+      <p class="loading">Connecting to Tenfold…</p>
+    </main>
+    <dialog aria-labelledby="dialog-title"></dialog>
+    <div id="toast" role="status" hidden></div>
+    <noscript>Enable JavaScript to use live matchmaking.</noscript>
+  </body>
+</html>
